@@ -40,7 +40,7 @@ You will need to [copy the emoji's id](https://support.discord.com/hc/en-us/comm
 
 There are also a few options for configuring the connection to discord
 
-```
+```json
 {
     "Discord": {
         "GatewayIntents": "GuildMessages, DirectMessages, Guilds"
