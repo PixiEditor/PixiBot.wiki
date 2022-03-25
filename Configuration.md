@@ -9,13 +9,13 @@ Here's the full scheme for PixiBot you can use in your `appsettings.json` file
 {
     "Bot": {
         "BotToken": "<bot-token-here>",
-        "FileChannels": [
+        "FileChannels": {
             ".pixi": [
                 "*",
                 "792146924110479361"
             ]
-        ],
-        "LoadingEmoji": "<a:processing:911926544560169020>",
+        },
+        "LoadingEmoji": "<a:processing:911926544560169020>"
     }
 }
 ```
