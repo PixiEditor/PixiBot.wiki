@@ -43,7 +43,7 @@ There are also a few options for configuring the connection to discord
 ```json
 {
     "Discord": {
-        "GatewayIntents": "GuildMessages, DirectMessages, Guilds"
+        "GatewayIntents": "GuildMessages, DirectMessages, Guilds, MessageContent"
     }
 }
 ```
